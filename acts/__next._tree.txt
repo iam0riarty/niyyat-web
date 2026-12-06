@@ -6,4 +6,4 @@
 :HL["/niyyat-web/_next/static/media/bff24dc14ce4541e-s.p.1mou8v493x-u7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"acts","h":96,"c":"$Q2"}]]
-0:{"b":"kN6ntr3AY2_FKaoGe57VN","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"M5tmE_43Nxf7zAA73uFgG","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
